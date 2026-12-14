@@ -1,6 +1,6 @@
 <div align="center">
 
-# Cristian Becerra
+<h1><img src="assets/profile-banner.svg" alt="Cristian Becerra — Product thinking, human-centered design, AI-assisted engineering" width="100%"></h1>
 
 **Product Builder & Open Source Contributor**
 
@@ -27,6 +27,8 @@ I'm particularly interested in the intersection of **product thinking, human-cen
 Threebot is an open-source platform for personal AI agents built on T3 Code. I'm an active contributor and a daily user, running my own agent teams on a self-hosted installation.
 
 Most of my contributions begin with a problem I encounter myself. I explore a solution, develop it with my agents, test it in context, and contribute it upstream.
+
+**[Read the Threebot case study](case-studies/threebot.md)** — the problems, selected contributions, and lessons learned through upstream review.
 
 **Selected contributions · [50+ merged pull requests](https://github.com/swk-tools/threebot/pulls?q=is%3Apr+is%3Amerged+author%3Acristianbdev)**
 
